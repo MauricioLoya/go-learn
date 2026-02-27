@@ -16,30 +16,21 @@ go-learn help           # Show help
 
 ## Installation
 
-### 1. Clone or create the project directory
-
 ```bash
-# If you have the repo:
-git clone <repo-url> ~/Developer/go-learn
-
-# Or if you're starting from scratch:
-mkdir -p ~/Developer/go-learn
+# 1. Clone the project
+git clone https://github.com/<user>/go-learn.git ~/Developer/go-learn
 cd ~/Developer/go-learn
-go mod init go-learn
-# (then add config.go, main.go, project.go files)
-```
 
-### 2. Build and install
-
-```bash
-cd ~/Developer/go-learn
+# 2. Build
 go build -o go-learn .
-mv go-learn /usr/local/bin/
+
+# 3. Install
+sudo mv go-learn /usr/local/bin/
 ```
 
-`/usr/local/bin` is in your system's PATH, so `go-learn` will be accessible from any directory.
+`/usr/local/bin` is in your PATH, so you can run `go-learn` from anywhere.
 
-### 3. Update after making changes
+## Update after making changes
 
 If you modify the source code and want to update the installed command:
 
